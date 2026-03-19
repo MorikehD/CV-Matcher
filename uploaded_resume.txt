@@ -1,0 +1,71 @@
+Morikeh Daramy
+Location: Birmingham	Email: Morikehd@gmail.com	Mobile: 07943969489
+LinkedIn: https://www.linkedin.com/in/morikeh-daramy-8a3670172	GitHub: MorikehD
+Personal Statement
+I am an enthusiastic mechanical engineering and computer science graduate who is passionate about automation and control systems. I am a keen and willing learner seeking chartered status with the IMechE and gaining experience as control systems engineer. I have displayed the ability to design project-based solutions successfully. I have practical engineering experience gained through my studies at the University of Southampton where I completed my third-year project in the development of hybrid powertrains for UAVs. Here, I gained hands-on experience in control systems for a BLDC motor and manipulated it to work as both a generator and a motor. I seek to further enhance these skills and work with PLC, HMI and SCADA systems. I have hands-on programming experience developing a number of web applications as well as challenging myself to complete coding challenges on Codewars.
+Technical Skills
+Proficient in 3D and 2D CAD Design (SOLIDWORKS), 
+Producing engineering drawings
+Programming Languages: Java, Python, JavaScript, PHP, C++
+Embedded systems & microcontrollers (Arduino, Raspberry Pi, TI Motor Drives), 
+Manufacturing processes & CNC machining, (CNC, lathe, milling, welding)
+
+Education
+Imeta Training: AI in Business							          April 2025 – July 2025
+Level 3 Qualification
+Research into how businesses use AI to support their activities with a wide variety of case studies and use cases. A Capstone Project to apply learnings to a novel use case for AI in Business.
+
+Aston University							September 2023 – September 2024
+MSc Computer Science
+
+University of Southampton						              September 2013 - July 2018
+BEng Mechanical Engineering
+Systems Design and Computing: Designed and developed two robots to compete in the Eurobot Challenge. Developing skills in software development using Arduino and applying creating thinking to solve the design challenges of each robot.
+Attained a module score of 76%
+
+Fluid Mechanics: This module introduced fundamental principles of conservation (mass, momentum and energy) laws of fluid flow, potential (ideal) flow, inviscid compressible flow and viscous flow
+Attained a module score of 77%
+
+King Edwards VI Aston School 						              September 2011 - July 2013
+Mathematics A*, Further Mathematics A, Physics B, Chemistry B
+
+Oldbury Academy							              September 2006 - July 2011
+10 GCSE’s including A* Mathematics, A Physics, A* Chemistry and B English
+Relevant Experience
+University of Southampton - Design Intern 					      June 2016 - August 2016
+Analysed the feasibility of software and hardware solutions for undergraduate projects, assessing technical compatibility, budget constraints, and practical application.
+Independently completed assigned projects, rigorously evaluating their suitability and ensuring alignment with academic goals and project specifications.
+Compiled detailed reports on identified challenges, recommending solutions and adjustments to optimise project outcomes.
+
+Birmingham - Engineering Education Scheme - Student Engineer 	               September 2011 - July 2012
+I successfully supported the solution of designing an insulating lagging system for pipes that was easily removable for inspection by the National Grid. 
+I had lab experience, safely testing the materials proposed for the solution 
+Lead the county presentation
+We succeeded in producing an easily removable insulation pipe device, achieving recognition from senior figures at the National Grid 
+Additional Experience
+Just Eat/GETIR/Uber Eats, Birmingham – Food Courier			       January 2020 – December 2022
+Demonstrating great time management skills, as well as organisational skills.
+Demonstrated adaptability and problem-solving skills by navigating unforeseen challenges, such as traffic delays and route changes, to maintain high standards of service.
+Boost Juice Bar, Southampton – Bartender				 September 2019 – December 2019
+
+Nativ, Southampton – Waiter/Supervisor				          July 2019 – September 2019
+Supported smooth daily operations in a popular African restaurant, recognized for exceptional work ethic and promoted to a supervisory role within weeks of joining. Gaining more responsibilities to add to my usual waiting services. 
+CooperVision, Southampton – Warehouse Operative 				    January 2019 – June 2019
+
+Max’s Brasserie, Southampton – Waiter				       August 2018 – December 2018
+
+QIO Technologies, Farnborough - Software Intern				   June 2017 - August 2017
+Conducted 20+ automated API tests daily using Postman, efficiently handling a dynamic task list assigned by my supervisor and ensuring comprehensive coverage of test cases
+
+Hobbies
+Codecademy – Full-Stack Engineer					                      January 2025 – Present
+Node.js, JavaScript, SQL, Express.JS, React, TDD
+Codewars					                      			       October 2024 – Present
+Coding challenges in a range of programming languages
+University of Southampton - Robotics Society- Group Design Project Lead           September 2013 - July 2016
+I developed projects, gaining hands-on experience in building and design
+I developed 3D CAD skills in SOLIDWORKS, designing moveable parts
+I produced engineering drawings to British Standards from CAD designs
+I developed and built functional electrical circuits
+I developed skills in software development
+

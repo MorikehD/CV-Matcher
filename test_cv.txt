@@ -1,0 +1,67 @@
+Morikeh Daramy
+Location: Birmingham	Email: Morikehd@gmail.com	Mobile: 07943969489
+LinkedIn: https://www.linkedin.com/in/morikeh-daramy-8a3670172	GitHub: MorikehD
+Personal Statement
+I am an enthusiastic computer science graduate who is passionate about software development. I have practical computing experience gained through my studies at Aston University, which I am keen to showcase in this role. Please see GitHub for a portfolio of projects.
+Technical Skills
+Proficient in Java, Python, JavaScript, PHP, HTML, CSS and C++, object-oriented programming
+Version control (Git and GitHub), Data Structures and Algorithms, Database management (SQL, MySQL), Software testing & debugging, API testing (Postman), Front-end development, Back-end development (Flask), Agile & Scrum methodologies
+Education
+Imeta Training: AI in Business							          April 2025 – July 2025
+Level 3 Qualification
+Research into how businesses use AI to support their activities and a Capstone Project to apply learnings to a novel use case for AI in Business.
+
+Aston University							September 2023 – September 2024
+MSc Computer Science
+Software Engineering: Studied the foundations of software system design including UML structural diagrams and behavioural diagrams. The module was highlighted by an individual assignment whereby I wrote a 2000-word report investigating concurrency patterns used in software design.
+Attained a module score of 82.4%
+
+Team Project: Developed an e-commerce website from scratch within a group of 7 students. It was a fantastic opportunity to develop skills in software collaboration using GIT and GITHUB. My main tasks were developing webpages using HTML and CSS, as well as supporting the backend ensuring our features were functional.
+
+Dissertation: Developed a full-stack software application for a remote learning questioning tool. Software such as Padlet needed optimising for distance learning practices. I developed a set of requirements and optimisation features to include in a bespoke piece of software to be used by teachers and students in distance learning.
+
+University of Southampton						              September 2013 - July 2018
+BEng Mechanical Engineering
+Systems Design and Computing: Designed and developed two robots to compete in the Eurobet Challenge. Developing skills in software development using Arduino and applying creative thinking to solve the design challenges of each robot.
+Attained a module score of 76%
+
+King Edwards VI Aston School 						              September 2011 - July 2013
+Mathematics A*, Further Mathematics A, Physics B, Chemistry B
+
+Oldbury Academy							              September 2006 - July 2011
+10 GCSE’s including A* Mathematics, A Physics, A* Chemistry and B English
+Relevant Experience
+QIO Technologies, Farnborough - Software Intern				   June 2017 - August 2017
+Conducted 20+ automated API tests daily using Postman, efficiently handling a dynamic task list assigned by my supervisor and ensuring comprehensive coverage of test cases
+Leveraged Postman for effective test execution and reporting, facilitating clear communication of test outcomes with the development team and enhancing troubleshooting processes.
+Provided actionable feedback on API test results, supporting further research and contributing to continuous improvement in product quality.
+Utilised strong organisational skills to prioritise tasks, manage a high-volume workload, and consistently meet project deadlines within a fast-paced team environment.
+University of Southampton - Design Intern 					      June 2016 - August 2016
+Analysed the feasibility of software and hardware solutions for undergraduate projects, assessing technical compatibility, budget constraints, and practical application.
+Independently completed assigned projects, rigorously evaluating their suitability and ensuring alignment with academic goals and project specifications.
+Compiled detailed reports on identified challenges, recommending solutions and adjustments to optimise project outcomes.
+Additional Experience
+Just Eat/GETIR/Uber Eats, Birmingham – Food Courier			       January 2020 – December 2022
+Demonstrating great time management skills, as well as organisational skills.
+Demonstrated adaptability and problem-solving skills by navigating unforeseen challenges, such as traffic delays and route changes, to maintain high standards of service.
+Boost Juice Bar, Southampton – Bartender				 September 2019 – December 2019
+
+Nativ, Southampton – Waiter/Supervisor				          July 2019 – September 2019
+Supported smooth daily operations in a popular African restaurant, recognized for exceptional work ethic and promoted to a supervisory role within weeks of joining. Gaining more responsibilities to add to my usual waiting services. 
+CooperVision, Southampton – Warehouse Operative 				    January 2019 – June 2019
+
+Max’s Brasserie, Southampton – Waiter				       August 2018 – December 2018
+Hobbies
+Codecademy – Full-Stack Engineer					                      January 2025 – Present
+Node.js, JavaScript, SQL, Express.JS, React, TDD
+
+Codewars					                      			       October 2024 – Present
+Coding challenges in a range of programming languages
+
+University of Southampton - Robotics Society- Group Design Project Lead             September 2013 - July 2016
+I developed projects, gaining hands-on experience in building and design
+I developed 3D CAD skills in SOLIDWORKS, designing moveable parts
+I developed and built functional electrical circuits
+I developed skills in software development on microprocessors
+References
+AVAILABLE UPON REQUEST

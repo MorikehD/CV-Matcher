@@ -1,0 +1,12 @@
+pandas
+TfidfVectorizer
+re
+Document
+cosine_similarity
+LogisticRegression
+train_test_split
+
+run the clean_data.py file to clea the dataset.
+    change the path of the UpdatedResumeDataSet(in).csv
+Then run the cv_matcher file
+    change the path for the CV Tech Role B.docx
